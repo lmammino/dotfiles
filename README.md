@@ -79,6 +79,21 @@ in Claude Code, add the following to `~/.claude/settings.json`:
 [`config/atuin/config.toml`](config/atuin/config.toml). Running `setup.sh`
 symlinks it into `~/.config/atuin/config.toml`.
 
+## Starship config
+
+[Starship](https://starship.rs) (prompt) configuration lives in
+[`config/starship/starship.toml`](config/starship/starship.toml). Running
+`setup.sh` symlinks it into `~/.config/starship.toml`.
+
+The Google Cloud segment is hidden by default and never shows the account
+email. To show it in a project, set `CLOUDSDK_CORE_PROJECT` there, for example
+with a `mise.toml` in the project root:
+
+```toml
+[env]
+CLOUDSDK_CORE_PROJECT = "your-gcp-project-id"
+```
+
 ## Contributing
 
 Everyone is very welcome to contribute to this project. You can contribute just

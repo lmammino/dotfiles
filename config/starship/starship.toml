@@ -1,0 +1,9 @@
+# Starship prompt configuration
+# Docs: https://starship.rs/config/
+
+[gcloud]
+# Show the Google Cloud segment only where CLOUDSDK_CORE_PROJECT is set
+# (set per project, e.g. in a mise.toml [env] block).
+detect_env_vars = ['CLOUDSDK_CORE_PROJECT']
+# Show project and region, not the account email.
+format = 'on [$symbol$project(\($region\))]($style) '

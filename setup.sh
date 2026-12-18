@@ -23,6 +23,12 @@ mkdir -p "$HOME/.config/atuin"
 ln -sf ${SCRIPT_DIR}/config/atuin/config.toml "$HOME/.config/atuin/config.toml"
 { set +x; } 2>/dev/null
 
+echo "→ Symlinking Starship config into ~/.config/"
+set -x
+mkdir -p "$HOME/.config"
+ln -sf ${SCRIPT_DIR}/config/starship/starship.toml "$HOME/.config/starship.toml"
+{ set +x; } 2>/dev/null
+
 echo "→ Symlinking Claude Code status line script into ~/.claude/"
 set -x
 mkdir -p "$HOME/.claude"
